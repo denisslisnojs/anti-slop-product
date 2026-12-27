@@ -1,19 +1,21 @@
-# Interface
+# Interface and usability
 
-## Character
-
-- Pick the typeface for a reason. Inter, Geist, Roboto, Space Grotesk and the system font are fine when you can say why. Check that it covers every language the product ships in.
-- Restyle stock components. Untouched shadcn/Tailwind, Material or Bootstrap defaults are recognised at once.
-- Radius, shadow and spacing carry meaning. Related things sit close, unrelated things sit apart, and items of different importance look different.
-- Give each colour a job: action, danger, selected. No coloured card edges, glows or gradient text without a reason.
-- Motion answers an action. Respect the reduced-motion setting.
-- Emoji are not icons.
+The look is in [design.md](design.md). This file is about using it.
 
 ## Structure
 
 - Open with the question the person came to answer. Never show the same figure twice on one screen.
 - One main action per screen, and it is the most visible one.
 - Buttons say what happens ("Delete 3 files"), not "OK" or "Submit".
+
+## Comfort
+
+- Count the presses for the most frequent task, then remove one.
+- Remember what the person chose last time.
+- Put a result where the eye already is. A message far from the button gets missed.
+- Say what will happen before a surprising step, and offer undo after it.
+- A keyboard shortcut for the main action on a computer; the main button within reach of a thumb on a phone.
+- Explain with the interface itself. If a screen needs a tutorial, simplify the screen.
 
 ## Controls
 

@@ -1,8 +1,8 @@
 # Anti-slop product
 
-A Claude Code skill for software that should not read as AI slop. A short core of 26 rules, mostly hard limits, plus separate notes on interface and accessibility, copy, security, and code and reporting, which Claude reads when the work calls for them.
+A Claude Code skill for software that should not look or feel like AI slop. Its weight is on design and usability, because that is what people notice first: find an idea in the subject's own world, make one thing worth looking at, make it comfortable, then look at real screenshots and fix what is weak. A short floor covers readable code, security and honest reporting.
 
-The rules share one idea: slop starts where nobody made a decision.
+It has 24 rules and separate notes that Claude reads when the work calls for them. They share one idea: slop starts where nobody made a decision.
 
 ## What the comparison showed
 
@@ -44,7 +44,7 @@ What you ask for always outranks the rules. If you want purple, you get purple.
 
 - It does not detect whether AI made something.
 - It does not run a scanner. For automatic checks of a page, try [design-slop-cop](https://github.com/AdrianKrebs/design-slop-cop).
-- Its effect on finished products has not been measured yet. Studies of instruction files mostly find small or no gains in task success, so keep tests, linters and permissions for what must not break.
+- Its effect has not been measured properly. A few small trials are described in the evidence file. Studies of instruction files mostly find small or no gains in task success, so keep tests, linters and permissions for what must not break.
 - The security notes are a minimum, not an audit.
 
 ## Credits

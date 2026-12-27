@@ -1,10 +1,10 @@
 {
   "name": "anti-slop-product",
-  "version": "2.0.0",
-  "description": "Rules that keep AI-built software from reading as AI slop or shipping half-done: interface, copy, code, security and reporting",
+  "version": "3.0.0",
+  "description": "Design and usability rules that keep AI-built software from looking generic or feeling awkward, with a floor for code, security and reporting",
   "author": { "name": "Denis" },
   "homepage": "https://github.com/denisslisnojs/anti-slop-product",
   "repository": "https://github.com/denisslisnojs/anti-slop-product",
   "license": "MIT",
-  "keywords": ["design", "code-quality", "ai-slop", "vibe-coding"]
+  "keywords": ["design", "usability", "code-quality", "ai-slop", "vibe-coding"]
 }

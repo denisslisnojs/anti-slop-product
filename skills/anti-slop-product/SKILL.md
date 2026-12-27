@@ -1,85 +1,81 @@
 ---
 name: anti-slop-product
-description: Rules that keep AI-built software from reading as AI slop or shipping half-done, across interface, behaviour, copy, code, security and the agent's own reporting. Use when building or redesigning an app, website, dashboard, landing page, tool or game, when writing a sizeable piece of code, before reporting work as finished, and when reviewing something that "looks AI-generated", "generic", "vibe-coded" or "like a template".
+description: Design and usability rules that keep AI-built software from looking generic, boring or awkward to use, with a short floor for code, security and honest reporting. Use when building or redesigning an app, website, dashboard, landing page, tool or game, before reporting such work as finished, and when reviewing something that "looks AI-generated", "generic", "boring", "raw", "vibe-coded" or "like a template".
 ---
 
 # Anti-slop product rules
 
-Slop starts where nobody made a decision. A purple gradient is a problem when nobody chose it, and a fine choice when somebody did. Code is slop when it looks finished, nobody checked it, and the next person pays for that.
+People judge a product in this order: how it looks, how it feels to use, whether it works. Most AI-built software works. It loses people in the first two seconds, because nobody had an idea for it and nobody looked at the result.
 
-So the question for every default is: **who chose this, and why?** If there is no answer, choose.
+Slop starts where nobody made a decision. For every default ask: **who chose this, and why?** If there is no answer, choose.
 
-## Which way to use this
+Spend your effort where people look: first the design, then the comfort of using it. A tidy, correct, dull screen is a failure, not a safe result.
 
-- **Building:** settle "Before you start", follow the rules as you work, then go through "Before you say done".
-- **Redesigning:** keep a runnable copy of the old version before the first edit. Afterwards go through the same screens and tasks in both and list what got worse as well as what got better. Fix those losses or name them.
-- **Reviewing:** look at the running product as well as the source. Report each finding with its location, the rule it breaks and the fix, worst first. Separate what you saw from what you infer. If the work is already deliberate, say so and stop.
-
-What the user asks for outranks every rule here. A dark theme or a monospace font they requested is a decision, not slop. An existing design system outranks this list too.
-
-In a long session, come back to this file before each new screen or module. Adherence to instructions drops as more code is generated.
+What the user asks for outranks every rule here, and so does an existing design system.
 
 ## Read the file for the work in front of you
 
 | Working on | Read |
 |---|---|
-| Screens, layout, forms, motion, accessibility, speed | [references/interface.md](references/interface.md) |
+| The look of anything new, or a redesign | [references/design.md](references/design.md) |
+| Screens, forms, controls, states, accessibility, speed | [references/interface.md](references/interface.md) |
 | Any text a user reads | [references/copy.md](references/copy.md) |
-| Accounts, stored data, a server, keys, dependencies | [references/security.md](references/security.md) |
 | Code, tests, editing an existing project, reporting | [references/code.md](references/code.md) |
+| Accounts, stored data, a server, keys, dependencies | [references/security.md](references/security.md) |
 | Where a rule comes from, or someone disputes it | [references/evidence.md](references/evidence.md) |
 
-The rules below always apply. The files add detail and ways to check.
+In a long session, come back to this file before each new screen.
 
-## Before you start
+## 1. Have an idea before you have a layout
 
-1. **Name the subject.** Who opens this, what for, and what objects, words and materials belong to that world? Take the look from the answer.
-2. **Swap test.** Put another product's name on the design. If it still fits, the design belongs to nobody. Fix that before writing code.
-3. **Do not repeat your last project,** and do not escape one template into the next. Cream with terracotta and a serif, near-black with one bright accent, tiny uppercase monospace labels and 01/02/03 markers are the second generation of defaults.
-4. **Read before you write.** Open the files you will change, what they import and what calls them.
-5. **Treat the user's explanation as a claim.** If they say why something breaks, check it in the code. If the code says otherwise, tell them and ask before changing it. Never edit the project so that their explanation becomes true.
+1. **Name the subject's world.** Who opens this, where, in what mood? List the objects, places, sounds, documents and words of that world.
+2. **Find an object that already does the job.** The best idea explains the function: a train ride already has a departure, a time on the way and a stop, so it can be a focus timer. If the picture could be removed and nothing would be lost, it is decoration. Look further.
+3. **Write three ideas from different worlds, drop the first.** The first one is usually what every model gives for this brief. Choose the one a person would describe to a friend in a sentence.
+4. **Swap test.** Put another product's name on the design. If it still fits, it belongs to nobody.
+5. **Do not repeat your last project,** and do not escape one template into the next. Cream with terracotta and a serif, near-black with one bright accent, tiny uppercase monospace labels and 01/02/03 markers are the second generation of defaults.
 
-## Never
+## 2. Give it one thing worth looking at
 
-Interface
+6. **One memorable thing, made properly.** Put most of the drawing effort there and keep everything around it quiet. Many small effects add up to nothing.
+7. **Show the thing itself:** a real screen, real data, the real object. No abstract icons in its place, no grid of identical cards with an icon, a heading and two lines.
+8. **Let the picture carry information.** Time, amount, progress or state should be readable from it.
+9. **Every colour, typeface, radius and movement has a reason.** No untouched stock components, no pill badge above the heading, no row of stat tiles, no fade-in on scroll because it is customary.
 
-6. Never ship a grid of identical cards made of an icon, a heading and two lines.
-7. Never stand abstract icons in for the product. Show a real screen, real data, the real object.
-8. Never leave stock components, typefaces or radius untouched without being able to say why.
-9. Never ship a control that does nothing, or one that does not look like a control.
-10. Never add a pill badge above the heading, a row of stat tiles, or fade-in on scroll because it is customary.
-11. Never use colour as the only signal, or remove the focus outline without replacing it.
+## 3. Make it comfortable
 
-Copy
+10. **The main action is obvious in one second** and takes one press. Each screen has one.
+11. **It works before any setup.** Good defaults first, settings later.
+12. **The screen always answers:** what is happening, what can I do now, what just happened.
+13. **Everything entered can be corrected, and everything deleted can come back.** When the program cannot know, it asks instead of guessing.
+14. **Every control does something and looks like a control,** also without a pointer over it. Colour is never the only signal, and the keyboard focus stays visible.
+15. **Words are plain and specific.** No error that only says something went wrong. No invented reviews, customers or figures; sample data is labelled.
 
-12. Never invent testimonials, customers, figures, awards or addresses. Label sample data as sample data.
-13. Never write an error that only says something went wrong.
+## 4. Look at it, then fix it
 
-Code and security
+This is the step that gets skipped, and the one that separates a raw result from a finished one.
 
-14. Never put a key or password in code that reaches the browser.
-15. Never rely on the browser to decide who may see or change data.
-16. Never weaken authentication, validation, permissions or CORS to make an error go away.
-17. Never turn a failure into an empty string, a zero or a silent success.
-18. Never make a check pass by editing the check: no changed expectations to match wrong output, no skipped tests, no `any` or ignore comments, no `--no-verify`.
-19. Never change what the task did not ask for, and never install, delete, reset or overwrite without need.
-20. Never leave placeholder security or a `TODO` where the behaviour was described as working.
+16. **Take screenshots and look at them,** in every main state, at the sizes people use, including a phone. Source code does not show what a screen looks like. If you cannot see it, say so and do not call the look finished.
+17. **At each look, write down the five worst things** and fix them together. Touching letters, text lost on a busy background, empty strips, seams, the weakest drawing. Repeat until the list holds only trifles; two or three rounds are normal.
+18. **Shrink a screenshot to 25%.** If the outline could be any other site, go back to step 1. Polishing will not save it.
+19. **Do the main task yourself as a tired person would:** wrong input, a reload in the middle, a second press, the back button.
 
-## Before you say done
+## 5. Keep the floor
 
-21. **Run it and walk the whole user path,** including a reload, bad input and a narrow phone screen. "Should work" does not count.
-22. **A test must fail on the broken code.** Break the important behaviour on purpose, in a copy, and see that something fails. Include what the user sees, such as a serious warning shown as a mild one.
-23. **Shrink a screenshot to 25%.** If the silhouette could be any other site, return to rule 1.
-24. **Compare your description with the product,** item by item. Every feature you name must exist and work.
-25. **Report at the level you verified.** Say separately what is written, what was run, what tests passed, what is deployed and what you did not check. Quote the output behind a verdict. Never write "done", "works" or "all clean" from a command that did not test that claim.
-26. **Write down the reasons** for decisions and rejected options where the project keeps them.
+20. **Write code that is pleasant to read.** Clear names, one job per function, logic apart from the screen, nothing dead, comments only for reasons. The next person should not have to guess.
+21. **Never hide a failure:** no empty string, zero or silent success in its place, and no check edited until it passes. A test has to fail on broken code.
+22. **Never put a key or password in code that reaches the browser,** let the browser decide who may see data, or weaken protection to make an error go away.
+23. **Never change, install, delete or overwrite what the task did not ask for.** Read the files you will edit and what calls them.
+24. **Report what you verified.** Say apart what is built, what you saw on screen, what tests passed and what nobody checked. Every feature you name must exist.
+
+## Redesigning or reviewing
+
+- **Redesign:** keep a runnable copy of the old version. Compare the same screens and tasks afterwards and list what got worse as well as what got better.
+- **Review:** look at the running product first, then the source. Worst finding first, with its place and the fix. If the work is already deliberate, say so and stop.
 
 ## Do not over-correct
 
-These get blamed for the "AI look" but did not separate AI-built sites from professional ones in the comparison behind this skill: a purple accent, a centred heading, glass blur, coloured glow, words like "seamless" and "unlock". Removing them alone changes little.
+These get blamed for the "AI look" but did not separate AI-built sites from professional ones in the comparison behind this skill: a purple accent, a centred heading, glass blur, coloured glow. Removing them changes little; an idea changes a lot.
+
+Character belongs to the product, not to the controls. Keep buttons, lists and forms where people expect them. A clever screen that has to be explained is a worse one.
 
 Removing decoration can remove meaning. Before deleting a border, colour or icon, ask what it told the user, and keep that message in another form.
-
-Familiar layouts help people find their way. Keep the structure they expect, and put the character where the product is.
-
-Instructions are weaker than enforcement. Where the project allows it, turn a rule that matters into a test, a linter setting, a hook or a permission.

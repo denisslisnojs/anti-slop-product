@@ -92,9 +92,19 @@ Numbers come from abstracts or the parts of each paper that were read; several a
 - [Nielsen Norman Group on AI prototyping](https://nngroup.com/articles/ai-prototyping/): weak grouping and hierarchy, inconsistent spacing, a shared generic style.
 - [Wiz on vibe-coded apps](https://www.wiz.io/blog/common-security-risks-in-vibe-coded-apps): passwords and API keys in browser code, open database tables.
 - [Dominic Elm on code slop](https://dev.to/d3lm/what-makes-ai-generated-code-slop-40on), [Anaconda](https://www.anaconda.com/blog/deslopping-ai-code), [Evil Martians](https://evilmartians.com/chronicles/ten-anti-ai-slop-moves-for-frontend-projects-going-faster-than-humans-can-review): examples and ways to check.
-- [unslop-ui](https://github.com/iamneilroberts/claude-skills/blob/main/skills/unslop-ui/SKILL.md) and [avoid-ai-design](https://github.com/funboy322/avoid-ai-design): catalogues of visual signs. The idea of second-generation defaults in rule 3 comes from the latter.
+- [unslop-ui](https://github.com/iamneilroberts/claude-skills/blob/main/skills/unslop-ui/SKILL.md) and [avoid-ai-design](https://github.com/funboy322/avoid-ai-design): catalogues of visual signs. The idea of second-generation defaults in rule 5 comes from the latter.
 
 Rules without a study behind them rest on advice that several practitioners repeat independently, or on common engineering practice.
+
+## Trials behind version 3
+
+Small and informal, listed because they changed the direction of the skill.
+
+- **A process skill without design guidance.** Claude Sonnet built three small apps twice, with and without a skill about scope, small steps and independent review. The apps built with it handled some rare cases better. They did not look better: of two palette tools, the user and a separate AI judge, neither told which was which, both preferred the one built without it. The user called both focus timers boring and raw.
+- **What those builders lacked:** they could not see the rendered page, and were not given these rules.
+- **A third timer** started from an object in the subject's world and went through several rounds of screenshots and fixes. Section 4 comes from the defects found there. It also had a stronger model and far more time, so it does not prove the rules work.
+
+One user, one run per version. Version 3 itself has not been tested against version 2.
 
 ## Where sources disagree
 

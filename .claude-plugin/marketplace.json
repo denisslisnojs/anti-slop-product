@@ -6,7 +6,7 @@
     {
       "name": "anti-slop-product",
       "source": "./",
-      "description": "Rules that keep AI-built software from reading as AI slop or shipping half-done: interface, copy, code, security and reporting"
+      "description": "Design and usability rules that keep AI-built software from looking generic or feeling awkward, with a floor for code, security and reporting"
     }
   ]
 }
