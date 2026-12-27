@@ -1,0 +1,10 @@
+{
+  "name": "anti-slop-product",
+  "version": "1.0.0",
+  "description": "38 rules that keep AI-built software from reading as AI slop: interface, behaviour, copy, code and security",
+  "author": { "name": "Denis" },
+  "homepage": "https://github.com/denisslisnojs/anti-slop-product",
+  "repository": "https://github.com/denisslisnojs/anti-slop-product",
+  "license": "MIT",
+  "keywords": ["design", "code-quality", "ai-slop", "vibe-coding"]
+}
