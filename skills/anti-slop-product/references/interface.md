@@ -1,0 +1,51 @@
+# Interface
+
+## Character
+
+- Pick the typeface for a reason. Inter, Geist, Roboto, Space Grotesk and the system font are fine when you can say why. Check that it covers every language the product ships in.
+- Restyle stock components. Untouched shadcn/Tailwind, Material or Bootstrap defaults are recognised at once.
+- Radius, shadow and spacing carry meaning. Related things sit close, unrelated things sit apart, and items of different importance look different.
+- Give each colour a job: action, danger, selected. No coloured card edges, glows or gradient text without a reason.
+- Motion answers an action. Respect the reduced-motion setting.
+- Emoji are not icons.
+
+## Structure
+
+- Open with the question the person came to answer. Never show the same figure twice on one screen.
+- One main action per screen, and it is the most visible one.
+- Buttons say what happens ("Delete 3 files"), not "OK" or "Submit".
+
+## Controls
+
+- Options that look like plain text until the pointer is over them fail on a phone, where there is no hover. When you remove a frame, keep whatever told people the item can be pressed.
+- Touch targets at least 24×24 px, with room between them; aim for 44 px for the main actions.
+- No dead links and no "coming soon" sections nobody asked for.
+
+## States
+
+Build and look at each one: empty, first use, loading, error, partial data, offline, zero, one, a thousand rows, very long text and names, double click on submit, the back button, a reload in the middle.
+
+## Forms
+
+- A visible label on every field. A placeholder is not a label.
+- A mistake never clears what was typed. The message sits next to the field and says how to fix it.
+- Accept the formats people actually type (spaces in numbers, different date orders) and set the right input type and autocomplete.
+- Destructive actions can be undone, or ask first and name what will be lost.
+
+## Accessibility
+
+AI-generated interfaces fail contrast and colour use most often. Measure; do not judge by eye.
+
+- Text contrast at least 4.5:1, large text and control outlines 3:1. Check hover, disabled, placeholder and text over images.
+- A second signal beside colour: text, icon or shape.
+- Real elements: `button` for actions, `a` for links, headings in order, `label` tied to its field, `alt` that says what the image tells.
+- Walk the main task with the keyboard only. Focus is always visible and lands somewhere sensible after a dialog closes.
+- Set the page language. Check 200% zoom and a 360 px width: nothing is cut off and nothing scrolls sideways.
+- After writing, run a checker (axe, Lighthouse, WAVE) if one is available. Asking for accessibility in a prompt is not a check.
+
+## Speed
+
+- A library for one effect or one function is not worth its weight. Use the platform.
+- Images at the size they are shown, with width and height set, lazy below the fold.
+- Ship only the font weights and components in use.
+- Check once on a throttled connection. Nothing should jump as it loads.

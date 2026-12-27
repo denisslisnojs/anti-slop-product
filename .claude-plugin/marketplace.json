@@ -6,7 +6,7 @@
     {
       "name": "anti-slop-product",
       "source": "./",
-      "description": "38 rules that keep AI-built software from reading as AI slop: interface, behaviour, copy, code and security"
+      "description": "Rules that keep AI-built software from reading as AI slop or shipping half-done: interface, copy, code, security and reporting"
     }
   ]
 }

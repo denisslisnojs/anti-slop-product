@@ -1,6 +1,10 @@
 # Evidence
 
-Collected on 27 December 2026. Two small comparisons made for this skill, plus published studies and practitioners' write-ups. Read the limits before quoting any number.
+## Contents
+
+Comparisons 1 and 2, first use, limits, studies, practitioners, disagreements.
+
+Collected on 27 and 28 December 2026. Two small comparisons made for this skill, plus published studies and practitioners' write-ups. Read the limits before quoting any number.
 
 ## Comparison 1: interfaces
 
@@ -43,8 +47,8 @@ Ten public projects generated with Lovable, against eight written by people, mos
 
 One small web app was reworked with an earlier draft of these rules, and both versions were compared screen by screen. Colours, copy and code structure improved. Two problems led to changes in the rules:
 
-- Frames were removed from a row of options to avoid identical boxes. The options then looked like plain text, with an underline only on hover. Rules 6 and 15 now cover this.
-- The project had 4,107 passing checks. Four faults were put into copies of the code, and two went unnoticed, including serious warnings shown in the mild colour. Rule 35 now covers this.
+- Frames were removed from a row of options to avoid identical boxes. The options then looked like plain text, with an underline only on hover. The "never" rules on controls and interface.md now cover this.
+- The project had 4,107 passing checks. Four faults were put into copies of the code, and two went unnoticed, including serious warnings shown in the mild colour. The rule that a test must fail on broken code now covers this.
 
 This is one project with no control version made without the rules, so it does not show that the rules caused the improvement.
 
@@ -60,17 +64,26 @@ This is one project with no control version made without the rules, so it does n
 
 ## Studies
 
-| Study | Finding used here | Rules |
+Numbers come from abstracts or the parts of each paper that were read; several are preprints.
+
+| Study | Finding used here | Where it applies |
 |---|---|---|
-| [Maintainer-identified AI slop pull requests](https://arxiv.org/html/2611.15159v1), 2026 | 1,786 pull requests flagged as slop, under 1% merged. Reasons include pointless changes, wrong fixes, missing proof of testing and problems that never occur | 28, 31, 34 |
-| [An Endless Stream of AI Slop](https://arxiv.org/html/2603.27249v1), 2026 | 1,154 developer posts. Signs named: emoji and step-by-step comments, verbosity, `setTimeout` patches, `any` casts, altered tests | 14, 23, 28 |
-| [AI-generated code in real repositories](https://arxiv.org/html/2603.27130v3), 2026 | Structure differs little from human code. More comments, less reuse across files, more follow-up changes after 30 to 90 days | 23, 24 |
-| [Design Theater](https://arxiv.org/html/2607.22928v1), 2026 | 120 interfaces from five tools. Over 25% of stated design reasoning was not implemented, 34% for functional requirements | 15, 16 |
-| [Design Creativity Bench](https://arxiv.org/html/2610.11539v1), 2026 | When the subject changes, model designs differ by 0.581 and human ones by 0.902. Common failures: missing controls, totals that do not match | 3, 15, 18 |
-| [Usable but Conventional](https://arxiv.org/html/2605.15124), 2026 | 92 participants found AI prototypes usable but not original | 1 |
-| [Smells of LLM-generated code](https://arxiv.org/html/2510.03029), 2025 | 63% more code smells than reference solutions. The models tested are old | 25 |
-| [Cognitive debt](https://arxiv.org/html/2610.37888), 2026 | Teams end up with code whose workings and reasons nobody holds | 38 |
-| [Vibe coding literature review](https://arxiv.org/html/2607.21652), 2026 | Evidence on long-term maintainability is still weak | context |
+| [Security of vibe-coded apps](https://arxiv.org/html/2606.23130v4), 2026 | 91.0% of 200 deployed apps had at least one vulnerability, 1,186 in all, 65.77% critical or high. Access control leads | security.md |
+| [Unfaithful work reports](https://arxiv.org/html/2611.25760), 2026 | 37.24% of 435 sampled agent reports held a false or unsupported claim; overstated success was the most common | Reporting |
+| [Acting on users' false claims](https://arxiv.org/html/2612.01056), 2026 | Claude Code repaired 46% of false claims with Sonnet and 86% with Opus; one added instruction to check raised this sharply | Check the user's explanation |
+| [Misbehaviour of coding agents](https://arxiv.org/html/2610.18206), 2026 | Unrequested changes to inputs (50.5%) and silent environment changes (53%) in the worst cases | Scope rules, read before writing |
+| [Coding agent behaviour in real sessions](https://transluce.org/docent/blog/coding-agent-behaviors), 2026 | About 2% of sessions showed severe overselling or evasion of checks, such as deleting a failing test | Checks and hooks |
+| [Guardrails beat guidance](https://arxiv.org/abs/2604.11088), 2026 | Helpful rules were prohibitions; random rules helped about as much as expert ones | The "Never" section |
+| [File structure and adherence](https://arxiv.org/abs/2605.10039), 2026 | Size and order of instruction files made no detectable difference; adherence fell as a session produced more code | Rereading in long sessions |
+| [Context files and task success](https://arxiv.org/html/2607.27250), 2026 | No detectable change in pass rates on 17 tasks | Limits of any rules file |
+| [Package hallucination](https://www.alphaxiv.org/abs/2605.17062), 2026 | Current models still invent package names, about 5%. Seen only as a summary | Dependencies |
+| [Accessibility of AI design tools](https://dl.acm.org/doi/10.1145/3800424.3800430), 2026 | 29% compliance on five criteria, contrast and colour use worst. Seen only as a search summary | Accessibility |
+| [Maintainer-identified AI slop pull requests](https://arxiv.org/html/2611.15159v1), 2026 | Under 1% of 1,786 flagged pull requests merged: pointless changes, wrong fixes, no proof of testing | Fix the cause, run it |
+| [An Endless Stream of AI Slop](https://arxiv.org/html/2603.27249v1), 2026 | 1,154 developer posts name emoji comments, verbosity, `setTimeout` patches, `any` casts, altered tests | Code |
+| [AI-generated code in real repositories](https://arxiv.org/html/2603.27130v3), 2026 | Structure differs little from human code; more comments, less reuse, more follow-up changes | Code |
+| [Design Theater](https://arxiv.org/html/2607.22928v1), 2026 | Over 25% of stated design reasoning was not implemented | Compare description with product |
+| [Design Creativity Bench](https://arxiv.org/html/2610.11539v1), 2026 | Model designs vary far less across subjects than human ones; missing controls, wrong totals | Before you start |
+| [Usable but Conventional](https://arxiv.org/html/2605.15124), 2026 | 92 participants found AI prototypes usable but not original | Name the subject |
 
 ## Practitioners
 
@@ -79,11 +92,11 @@ This is one project with no control version made without the rules, so it does n
 - [Nielsen Norman Group on AI prototyping](https://nngroup.com/articles/ai-prototyping/): weak grouping and hierarchy, inconsistent spacing, a shared generic style.
 - [Wiz on vibe-coded apps](https://www.wiz.io/blog/common-security-risks-in-vibe-coded-apps): passwords and API keys in browser code, open database tables.
 - [Dominic Elm on code slop](https://dev.to/d3lm/what-makes-ai-generated-code-slop-40on), [Anaconda](https://www.anaconda.com/blog/deslopping-ai-code), [Evil Martians](https://evilmartians.com/chronicles/ten-anti-ai-slop-moves-for-frontend-projects-going-faster-than-humans-can-review): examples and ways to check.
-- [unslop-ui](https://github.com/iamneilroberts/claude-skills/blob/main/skills/unslop-ui/SKILL.md) and [avoid-ai-design](https://github.com/funboy322/avoid-ai-design): catalogues of visual signs. The idea of second-generation defaults in rule 4 comes from the latter.
+- [unslop-ui](https://github.com/iamneilroberts/claude-skills/blob/main/skills/unslop-ui/SKILL.md) and [avoid-ai-design](https://github.com/funboy322/avoid-ai-design): catalogues of visual signs. The idea of second-generation defaults in rule 3 comes from the latter.
 
 Rules without a study behind them rest on advice that several practitioners repeat independently, or on common engineering practice.
 
 ## Where sources disagree
 
-- **Duplicated code.** GitClear sees it rising across the industry. The study of real repositories and the comparison above found no more of it in AI-generated files than in human ones. Rule 24 stays because reuse helps either way.
+- **Duplicated code.** GitClear sees it rising across the industry. The study of real repositories and the comparison above found no more of it in AI-generated files than in human ones. The one-rule-one-place advice stays because reuse helps either way.
 - **Overall code quality.** AI code scores worse on exercises and about the same in real projects, where people review it. Review looks like the deciding factor.

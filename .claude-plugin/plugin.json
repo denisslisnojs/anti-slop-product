@@ -1,7 +1,7 @@
 {
   "name": "anti-slop-product",
-  "version": "1.0.0",
-  "description": "38 rules that keep AI-built software from reading as AI slop: interface, behaviour, copy, code and security",
+  "version": "2.0.0",
+  "description": "Rules that keep AI-built software from reading as AI slop or shipping half-done: interface, copy, code, security and reporting",
   "author": { "name": "Denis" },
   "homepage": "https://github.com/denisslisnojs/anti-slop-product",
   "repository": "https://github.com/denisslisnojs/anti-slop-product",
