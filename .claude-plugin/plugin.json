@@ -1,6 +1,6 @@
 {
   "name": "anti-slop-product",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "description": "Design and usability rules that keep AI-built software from looking generic or feeling awkward, with a floor for code, security and reporting",
   "author": { "name": "Denis" },
   "homepage": "https://github.com/denisslisnojs/anti-slop-product",

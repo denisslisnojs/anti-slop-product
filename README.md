@@ -2,7 +2,7 @@
 
 A Claude Code skill for software that should not look or feel like AI slop. Its weight is on design and usability, because that is what people notice first: take the idea from the product's own content, compare three rough directions, write the decisions down once, make it comfortable, then look at real screenshots and fix what is weak. A short floor covers readable code, security and honest reporting.
 
-Version 3.2 adds thirty colour combinations by the Japanese artist Sanzo Wada, checked for screens, tells Claude to use the design tools you have connected, and has it offer you three ideas to choose from before it builds.
+It says what it understood before it starts, offers typefaces for Latin and Cyrillic, and ends with a report you can check. It also has thirty colour combinations by the Japanese artist Sanzo Wada, checked for screens. It tells Claude to use the design tools you have connected, and has it offer you three ideas to choose from before it builds.
 
 It has 26 rules and separate notes that Claude reads when the work calls for them. They share one idea: slop starts where nobody made a decision.
 

@@ -110,6 +110,15 @@ Fresh builders with only the rules and a brief: a subscription tracker, a decisi
 - **The user chooses the direction.** Added at the request of the user of this skill, who wanted to hear the ideas before the work starts. It fits the study with designers above, where concrete input helped, but it has not been tried.
 - **Not shown.** Judged by the author of the rules on one layout. No fresh builder has worked with this version yet, and nobody has compared it with version 3.1. The advice on connected tools is reasoning, not a result.
 
+## What a real project showed, version 3.3
+
+One user, one desktop program for collecting files, worked on with versions 3.0 and 3.1 and then with a design canvas.
+
+- **3.0** led to a drawn filing cabinet, which the user rejected. **3.1** gave three drafts and a new look in about ten minutes, which the user called better. The builder chose the draft alone, so 3.2 lets the user choose.
+- **The canvas pass** took about six minutes and pleased the user more. It replaced the Windows system font, let the colour of the content fill the whole window, and removed a status that every row repeated. The rules should have caught all three. Hence type.md and the line about repeated marks.
+- **Nothing asked what the product should do,** and the user could not tell which rules had been followed. Hence the end of rule 1 and the form of the report in rule 26.
+- **Not shown:** nobody has built anything with 3.3 yet. Whether the skill loads by itself in ordinary use has not been measured either.
+
 ## Practitioners
 
 - [Adrian Krebs, 1,590 Show HN pages](https://www.adriankrebs.ch/blog/design-slop): 22% showed four or more template patterns. The [detector](https://github.com/AdrianKrebs/design-slop-cop) is open source.

@@ -5,8 +5,7 @@ The look is in [design.md](design.md). This file is about using it.
 ## Structure
 
 - Open with the question the person came to answer. With several questions, the most important one gets the largest type. Repeat a figure on one screen only where it answers another question or the first has scrolled away.
-- One main action per screen, and it is the most visible one.
-- Buttons say what happens ("Delete 3 files"), not "OK" or "Submit".
+- Buttons say what happens ("Delete 3 files"), not "OK" or "Submit". Where undo is impossible, ask first and name what will be lost.
 
 ## Comfort
 
@@ -32,14 +31,12 @@ Build and look at each one: empty, first use, loading, error, partial data, offl
 - A visible label on every field. A placeholder is not a label.
 - A mistake never clears what was typed. The message sits next to the field and says how to fix it.
 - Accept the formats people actually type (spaces in numbers, different date orders) and set the right input type and autocomplete.
-- Destructive actions can be undone, or ask first and name what will be lost.
 
 ## Accessibility
 
 AI-generated interfaces fail contrast and colour use most often. Measure; do not judge by eye.
 
 - Text contrast at least 4.5:1, large text and control outlines 3:1. Check hover, disabled, placeholder and text over images.
-- A second signal beside colour: text, icon or shape.
 - Real elements: `button` for actions, `a` for links, headings in order, `label` tied to its field, `alt` that says what the image tells.
 - Walk the main task with the keyboard only. Focus is always visible and lands somewhere sensible after a dialog closes.
 - Set the page language. Check 200% zoom and a 360 px width: nothing is cut off and nothing scrolls sideways.

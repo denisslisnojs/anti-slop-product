@@ -11,7 +11,7 @@ Slop starts where nobody made a decision. For every default ask: **who chose thi
 
 Spend your effort where people look: first the design, then the comfort of using it. A tidy, correct, dull screen is a failure, not a safe result.
 
-What the user asks for outranks every rule here, and so does an existing design system.
+What the user asks for outranks every rule here, and so does an existing design system. Talk to them in their language, without technical terms unless they use them first.
 
 ## Read the file for the work in front of you
 
@@ -19,6 +19,7 @@ What the user asks for outranks every rule here, and so does an existing design 
 |---|---|
 | The look of anything new, or a redesign | [references/design.md](references/design.md) |
 | Choosing colours, or a palette that looks like every other | [references/colour.md](references/colour.md) |
+| Choosing a typeface, for any language | [references/type.md](references/type.md) |
 | Screens, forms, controls, states, accessibility, speed | [references/interface.md](references/interface.md) |
 | Any text a user reads | [references/copy.md](references/copy.md) |
 | Code, tests, editing an existing project, reporting | [references/code.md](references/code.md) |
@@ -39,10 +40,10 @@ A tool does not replace the decisions. Its templates and styles are defaults lik
 
 ## 1. Have an idea before you have a layout
 
-1. **Name the use and the material.** Who opens this, where, how often? What is it made of: photos, sums, notes, routes? What states can one item be in, and what changes over time?
+1. **Name the use and the material.** Who opens this, where, how often? What is it made of: photos, sums, notes, routes? What states can one item be in, and what changes over time? **Then tell the user what you understood,** in two or three lines: who it is for, what it does first, what you leave out. A beautiful wrong product is still wrong. Ask only what would change the product, one question if possible.
 2. **Take the idea from that material and how it behaves:** its states, its changes, what connects or runs out. If the idea could be removed and nothing would be lost, it is decoration.
 3. **Borrow how a thing works, never how it looked.** No drawers, handles, ruled paper, lamps, cords, enamel, wood or screws. A drawn old object makes software look twenty years old, however well it is drawn. Exceptions: games, illustrated scenes that are themselves the product, and a user who asks for retro.
-4. **Write four ideas, drop the first.** It is usually what every model gives for this brief. Drop any that needs an antique to be understood. **Tell the user the three left before you build,** in plain words, with the one you would take and why. Offer to sketch them. The user chooses, mixes or asks for others. How to present them is in design.md, part 3.
+4. **Write four ideas, drop the first.** It is usually what every model gives for this brief. Drop any that needs an antique to be understood. **Tell the user the three left before you build,** in the same message as rule 1, and let them choose. How is in design.md, part 3.
 5. **Do not repeat your last project,** and do not escape one template into the next. Cream with terracotta and a serif, near-black with one bright accent, tiny uppercase monospace labels, 01/02/03 markers, grey-green retro equipment with industrial lettering, and pure white with a near-black button, outlined buttons and flat saturated blocks are later generations of defaults.
 6. **Swap test.** Put another product's name on the design. If it still fits, it belongs to nobody.
 
@@ -80,7 +81,13 @@ This is the step that gets skipped, and the one that separates a raw result from
 23. **Never hide a failure:** no empty string, zero or silent success in its place, and no check edited until it passes. A test has to fail on broken code.
 24. **Never put a key or password in code that reaches the browser,** let the browser decide who may see data, or weaken protection to make an error go away.
 25. **Never change, install, delete or overwrite what the task did not ask for.** Read the files you will edit and what calls them.
-26. **Report what you verified.** Say apart what is built, what you saw on screen, what tests passed and what nobody checked. Every feature you name must exist.
+26. **Report so that the user can check you.** They cannot see whether these rules were followed, so end with a few plain lines:
+    - **Chosen:** the idea, colours and typeface, each with its reason
+    - **Was weak:** what you found in the screenshots and fixed, by place
+    - **Checked:** what you saw on screen, which tests passed
+    - **Not checked,** and what is still weak
+
+    Every feature you name must exist. A step you skipped is named as skipped. For a small change one or two sentences are enough.
 
 ## Redesigning or reviewing
 

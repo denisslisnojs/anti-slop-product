@@ -33,7 +33,7 @@ Examples in this skill are examples. If your idea resembles one, take another.
 
 ## 3. Three directions, chosen with the user
 
-**First in words.** For anything new, and for a redesign, stop before the code and give the user three ideas. Each takes a few lines without technical terms:
+**First in words.** For anything new, and for a redesign, stop before the code. Say what you understood (rule 1), then give the user three ideas. Each takes a few lines without technical terms:
 
 - a short name
 - the thought behind it, and what is on the main screen
@@ -61,8 +61,6 @@ Build the main screen three times, roughly, with the same real content: one for 
 
 Another accent colour is not another direction. Put the three screenshots next to each other and choose by: is the answer visible in a second, is the content the hero, would someone remember it, does it look current? Take the best part of the losers. Unless they left the choice to you, show the three to the user and ask which place on which one they like.
 
-If a design canvas is connected, draw the three there, side by side. Otherwise three simple pages do the same job.
-
 Rough means one screen, no settings, no extra states. It does not mean bare: a draft without its own ground, typeface and shapes cannot be compared.
 
 Then finish the winner without losing it. What made it win, its size, colour or nerve, stays at least as strong in the final screen.
@@ -83,7 +81,7 @@ Everything uses the sheet. A value outside it is either a mistake or a new decis
 
 ## 5. The parts
 
-**Typeface.** Compare two or three on real words, at the real size, in every language of the product, and say why one won. Titles are clearly larger than text, tighter, with line height near 1.1. Text is 15 to 17 px or more, side notes at least 13, line height near 1.45, no thin weights. Figures in columns have equal width. Check the gaps between large letters and digits by eye. The system font gives every product the same voice. It suits a quiet tool; where type carries the character, propose one named free typeface and ask for the download. The program carries the file and its licence. Without a download, look through all installed families, not only the default one.
+**Typeface.** Choose it with [type.md](type.md), in every language of the product, and say why it won. Titles are clearly larger than text, tighter, with line height near 1.1. Text is 15 to 17 px or more, side notes at least 13, line height near 1.45, no thin weights. Check the gaps between large letters and digits by eye.
 
 **Background.** Chosen, not left over. It carries more of the atmosphere than any other part, because it is the largest. It can be plain, tinted, coloured, or take light from the user's own content. Pure white is a choice like any other and needs its reason. So is a pale cool tint with a blue button, the next place models go when white is taken. [colour.md](colour.md) has grounds that are neither. Text on it passes the contrast check at its brightest and its darkest place.
 
@@ -130,7 +128,7 @@ Name places, not moods. "The digits touch" can be fixed, "needs polish" cannot.
 1. What do I see first, and is it the right thing?
 2. Which part is the weakest? Redraw it or remove it.
 3. Where is text hard to read, touching, cut off, or empty by accident?
-4. Which box, line or label can go without losing meaning?
+4. Which box, line or label can go without losing meaning? A mark on every row that says all is normal is noise: show only what differs.
 5. Is anything here only because such pages usually have it?
 6. Which value is not on the decision sheet?
 7. Which three words would a stranger use for the atmosphere? Compare them with yours.
