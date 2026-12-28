@@ -4,7 +4,7 @@ The look is in [design.md](design.md). This file is about using it.
 
 ## Structure
 
-- Open with the question the person came to answer. Never show the same figure twice on one screen.
+- Open with the question the person came to answer. With several questions, the most important one gets the largest type. Repeat a figure on one screen only where it answers another question or the first has scrolled away.
 - One main action per screen, and it is the most visible one.
 - Buttons say what happens ("Delete 3 files"), not "OK" or "Submit".
 
@@ -14,7 +14,7 @@ The look is in [design.md](design.md). This file is about using it.
 - Remember what the person chose last time.
 - Put a result where the eye already is. A message far from the button gets missed.
 - Say what will happen before a surprising step, and offer undo after it.
-- A keyboard shortcut for the main action on a computer; the main button within reach of a thumb on a phone.
+- A keyboard shortcut for the main action on a computer, shown on the button or in its tooltip; the main button within reach of a thumb on a phone.
 - Explain with the interface itself. If a screen needs a tutorial, simplify the screen.
 
 ## Controls

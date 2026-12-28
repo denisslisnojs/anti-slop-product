@@ -85,6 +85,23 @@ Numbers come from abstracts or the parts of each paper that were read; several a
 | [Design Creativity Bench](https://arxiv.org/html/2610.11539v1), 2026 | Model designs vary far less across subjects than human ones; missing controls, wrong totals | Before you start |
 | [Usable but Conventional](https://arxiv.org/html/2605.15124), 2026 | 92 participants found AI prototypes usable but not original | Name the subject |
 
+## Behind the design process of version 3.1
+
+- **Three directions.** In [Design Creativity Bench](https://arxiv.org/html/2610.11539v1) 15 models met over 90% of the brief criteria, but their designs changed far less between subjects than those of people (0.58 against 0.90), and varying the prompt did not help. The step to compare rough versions is our answer to that, not something the study tested.
+- **When to stop.** [GameUIAgent](https://arxiv.org/html/2603.14724): repair rounds helped weak screens most and gained almost nothing on good ones. The judge was a model, not people.
+- **Ask for the place, not a mark.** In a [study with 21 designers](https://arxiv.org/abs/2509.16779) direct edits and sketches were useful feedback, rankings were close to chance.
+- **One sheet of decisions.** [Why AI-generated UIs look off](https://dev.to/kiwibreaksme/why-ai-generated-uis-look-off-and-the-one-principle-that-fixes-it-4j20): each part is written without memory of the others. Opinion, no experiment.
+- **Bans shift the default.** [Anthropic on its design skill](https://claude.com/blog/improving-frontend-design-through-skills): told to avoid one font, the model moved to the next popular one. Naming the dimensions of design helped, exact values and vague wishes did not. Shown with examples, not measured.
+- **Signs and repairs.** [Spot the slop](https://world.hey.com/kostac/spot-the-slop-a-ui-designer-s-guide-to-fixing-ai-defaults-4c448c9c), a designer's opinion.
+
+## Trial of version 3.1
+
+Fresh builders with only the rules and a brief: a subscription tracker, a decision helper, a family recipe book. One model, three briefs, judged by the author of the rules, so read it as a hint and not as proof.
+
+- **Round one.** The ideas differed and came from the content. The dress did not: all three had a pure white ground, a near-black button, outlined buttons, the Windows system font and flat saturated blocks. One final screen was paler than the draft that won.
+- **What changed.** The atmosphere came in, along with drafts that differ in ground, typeface and shape, a reason beside every decision, softer colour on large areas, and the comparison of the final with its draft.
+- **Round two,** new builders, main screens only. Three different palettes, two of three left the system font, and the content became the picture: charges standing on their days, sliders painted with who would win, dishes drawn from their ingredients. What still repeats: a pale ground and a blue or indigo action colour. The sentence about that in design.md was added afterwards and has not been tried.
+
 ## Practitioners
 
 - [Adrian Krebs, 1,590 Show HN pages](https://www.adriankrebs.ch/blog/design-slop): 22% showed four or more template patterns. The [detector](https://github.com/AdrianKrebs/design-slop-cop) is open source.
@@ -105,6 +122,8 @@ Small and informal, listed because they changed the direction of the skill.
 - **A third timer** started from an object in the subject's world and went through several rounds of screenshots and fixes. Section 4 comes from the defects found there. It also had a stronger model and far more time, so it does not prove the rules work.
 
 One user, one run per version. Version 3 itself has not been tested against version 2.
+
+**What version 3.0 got wrong.** It told builders to find an object that already does the job and to draw it well, with a train as the example. Two apps built with that rule came out as a telephone switchboard and a steel filing cabinet, both in grey-green with industrial lettering. The user said they looked like the 1990s and 2000s. Version 3.1 takes the idea from the content and its states instead, and adds rules 3, 7, 8, 9 and the year test. The filing cabinet screen was redrawn by the author of these rules as a check, which shows the direction, not that another builder will reach it.
 
 ## Where sources disagree
 

@@ -1,8 +1,8 @@
 # Anti-slop product
 
-A Claude Code skill for software that should not look or feel like AI slop. Its weight is on design and usability, because that is what people notice first: find an idea in the subject's own world, make one thing worth looking at, make it comfortable, then look at real screenshots and fix what is weak. A short floor covers readable code, security and honest reporting.
+A Claude Code skill for software that should not look or feel like AI slop. Its weight is on design and usability, because that is what people notice first: take the idea from the product's own content, compare three rough directions, write the decisions down once, make it comfortable, then look at real screenshots and fix what is weak. A short floor covers readable code, security and honest reporting.
 
-It has 24 rules and separate notes that Claude reads when the work calls for them. They share one idea: slop starts where nobody made a decision.
+It has 26 rules and separate notes that Claude reads when the work calls for them. They share one idea: slop starts where nobody made a decision.
 
 ## What the comparison showed
 

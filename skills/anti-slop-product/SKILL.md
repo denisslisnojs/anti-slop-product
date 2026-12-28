@@ -28,44 +28,48 @@ In a long session, come back to this file before each new screen.
 
 ## 1. Have an idea before you have a layout
 
-1. **Name the subject's world.** Who opens this, where, in what mood? List the objects, places, sounds, documents and words of that world.
-2. **Find an object that already does the job.** The best idea explains the function: a train ride already has a departure, a time on the way and a stop, so it can be a focus timer. If the picture could be removed and nothing would be lost, it is decoration. Look further.
-3. **Write three ideas from different worlds, drop the first.** The first one is usually what every model gives for this brief. Choose the one a person would describe to a friend in a sentence.
-4. **Swap test.** Put another product's name on the design. If it still fits, it belongs to nobody.
-5. **Do not repeat your last project,** and do not escape one template into the next. Cream with terracotta and a serif, near-black with one bright accent, tiny uppercase monospace labels and 01/02/03 markers are the second generation of defaults.
+1. **Name the use and the material.** Who opens this, where, how often? What is it made of: photos, sums, notes, routes? What states can one item be in, and what changes over time?
+2. **Take the idea from that material and how it behaves:** its states, its changes, what connects or runs out. If the idea could be removed and nothing would be lost, it is decoration.
+3. **Borrow how a thing works, never how it looked.** No drawers, handles, ruled paper, lamps, cords, enamel, wood or screws. A drawn old object makes software look twenty years old, however well it is drawn. Exceptions: games, illustrated scenes that are themselves the product, and a user who asks for retro.
+4. **Write four ideas, drop the first.** It is usually what every model gives for this brief. Drop any that needs an antique to be understood. The three left become the drafts in rule 8.
+5. **Do not repeat your last project,** and do not escape one template into the next. Cream with terracotta and a serif, near-black with one bright accent, tiny uppercase monospace labels, 01/02/03 markers, grey-green retro equipment with industrial lettering, and pure white with a near-black button, outlined buttons and flat saturated blocks are later generations of defaults.
+6. **Swap test.** Put another product's name on the design. If it still fits, it belongs to nobody.
 
-## 2. Give it one thing worth looking at
+## 2. Choose a direction by looking
 
-6. **One memorable thing, made properly.** Put most of the drawing effort there and keep everything around it quiet. Many small effects add up to nothing.
-7. **Show the thing itself:** a real screen, real data, the real object. No abstract icons in its place, no grid of identical cards with an icon, a heading and two lines.
-8. **Let the picture carry information.** Time, amount, progress or state should be readable from it.
-9. **Every colour, typeface, radius and movement has a reason.** No untouched stock components, no pill badge above the heading, no row of stat tiles, no fade-in on scroll because it is customary.
+A model gives nearly the same design for every brief. Bans alone do not change that, they bring the next default. Comparing does.
+
+7. **Look at current products people admire in this field** before drawing. If you cannot open them, name three from memory and say so. Note what they share, since users expect it, and what none of them does. Do not copy one.
+8. **Make three rough versions of the main screen** with the same real content. Each has its own composition and its own atmosphere: ground, light, typeface, shapes, softness of colour. Compare the screenshots, choose one, take the best of the others. Two are enough for something small.
+9. **Write the decisions down once,** as variables: type sizes, spacing, radii, greys, colours with their jobs, shadows, motion. Each has a reason that comes from this product. Typeface, background, panels, buttons and animation follow them, so the screen reads as one piece.
+10. **The content is the most visible thing,** and one memorable part of it is made really well. Panels, lines and buttons step back. No grid of identical cards, no pill badge above the heading, no row of stat tiles, no fade-in because it is customary.
 
 ## 3. Make it comfortable
 
-10. **The main action is obvious in one second** and takes one press. Each screen has one.
-11. **It works before any setup.** Good defaults first, settings later.
-12. **The screen always answers:** what is happening, what can I do now, what just happened.
-13. **Everything entered can be corrected, and everything deleted can come back.** When the program cannot know, it asks instead of guessing.
-14. **Every control does something and looks like a control,** also without a pointer over it. Colour is never the only signal, and the keyboard focus stays visible.
-15. **Words are plain and specific.** No error that only says something went wrong. No invented reviews, customers or figures; sample data is labelled.
+11. **The main action is obvious in one second** and takes one press. Each screen has one.
+12. **It works before any setup.** Good defaults first, settings later.
+13. **The screen always answers:** what is happening, what can I do now, what just happened.
+14. **Everything entered can be corrected, and everything deleted can come back.** When the program cannot know, it asks instead of guessing.
+15. **Every control does something and looks like a control,** also without a pointer over it. Colour is never the only signal, and the keyboard focus stays visible.
+16. **Words are plain and specific.** No error that only says something went wrong. No invented reviews, customers or figures; sample data is labelled.
 
 ## 4. Look at it, then fix it
 
 This is the step that gets skipped, and the one that separates a raw result from a finished one.
 
-16. **Take screenshots and look at them,** in every main state, at the sizes people use, including a phone. Source code does not show what a screen looks like. If you cannot see it, say so and do not call the look finished.
-17. **At each look, write down the five worst things** and fix them together. Touching letters, text lost on a busy background, empty strips, seams, the weakest drawing. Repeat until the list holds only trifles; two or three rounds are normal.
-18. **Shrink a screenshot to 25%.** If the outline could be any other site, go back to step 1. Polishing will not save it.
-19. **Do the main task yourself as a tired person would:** wrong input, a reload in the middle, a second press, the back button.
+17. **Take screenshots and look at them,** in every main state, at the sizes people use, including a phone. Source code does not show what a screen looks like. If you cannot see it, say so and do not call the look finished.
+18. **At each look, write down the five worst things** and fix them together. Touching letters, text lost on a busy background, empty strips, seams, the weakest drawing. Keep the best version so far. Stop when the list holds only trifles; if two rounds do not lift it, change the direction. Put the finished screen next to its draft: careful work often makes it smaller, paler and greyer than the draft that won.
+19. **Shrink a screenshot to 25%.** If the outline could be any other site, go back to step 1. Polishing will not save it.
+20. **Guess the year.** Judging by looks alone, when was this made? If the honest answer is not the last few years, find what dates it and remove it. Ask the same about "made by AI". Both lists are in design.md.
+21. **Do the main task yourself as a tired person would:** wrong input, a reload in the middle, a second press, the back button.
 
 ## 5. Keep the floor
 
-20. **Write code that is pleasant to read.** Clear names, one job per function, logic apart from the screen, nothing dead, comments only for reasons. The next person should not have to guess.
-21. **Never hide a failure:** no empty string, zero or silent success in its place, and no check edited until it passes. A test has to fail on broken code.
-22. **Never put a key or password in code that reaches the browser,** let the browser decide who may see data, or weaken protection to make an error go away.
-23. **Never change, install, delete or overwrite what the task did not ask for.** Read the files you will edit and what calls them.
-24. **Report what you verified.** Say apart what is built, what you saw on screen, what tests passed and what nobody checked. Every feature you name must exist.
+22. **Write code that is pleasant to read.** Clear names, one job per function, logic apart from the screen, nothing dead, comments only for reasons. The next person should not have to guess.
+23. **Never hide a failure:** no empty string, zero or silent success in its place, and no check edited until it passes. A test has to fail on broken code.
+24. **Never put a key or password in code that reaches the browser,** let the browser decide who may see data, or weaken protection to make an error go away.
+25. **Never change, install, delete or overwrite what the task did not ask for.** Read the files you will edit and what calls them.
+26. **Report what you verified.** Say apart what is built, what you saw on screen, what tests passed and what nobody checked. Every feature you name must exist.
 
 ## Redesigning or reviewing
 
@@ -74,7 +78,7 @@ This is the step that gets skipped, and the one that separates a raw result from
 
 ## Do not over-correct
 
-These get blamed for the "AI look" but did not separate AI-built sites from professional ones in the comparison behind this skill: a purple accent, a centred heading, glass blur, coloured glow. Removing them changes little; an idea changes a lot.
+These get blamed for the "AI look" but did not separate AI-built sites from professional ones in the comparison behind this skill: a purple accent, a centred heading, glass blur, coloured glow. Removing them changes little; an idea changes a lot. Looking current is not slop either: slop is looking like nobody chose.
 
 Character belongs to the product, not to the controls. Keep buttons, lists and forms where people expect them. A clever screen that has to be explained is a worse one.
 
