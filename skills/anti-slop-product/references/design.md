@@ -31,11 +31,26 @@ Good ideas sit in the second and third line. The atmosphere decides how the idea
 
 Examples in this skill are examples. If your idea resembles one, take another.
 
-## 3. Three directions, seen side by side
+## 3. Three directions, chosen with the user
+
+**First in words.** For anything new, and for a redesign, stop before the code and give the user three ideas. Each takes a few lines without technical terms:
+
+- a short name
+- the thought behind it, and what is on the main screen
+- how it feels: ground, light, colours, mood
+- what it is good at and what it costs
+
+The three differ in concept, not only in colour. Say which one you would take and why. Then ask one question: which one, or a mix? Offer to sketch all three quickly, so that they can choose by looking.
+
+**Then in pictures, if they want them.** One small picture or one page of the app for each, shown together, with the same content. Minutes, not hours: nothing has to work yet. Say that these are sketches.
+
+Do not ask when the change is small, the user already described the look, or told you to decide. If nobody can answer, choose yourself, say what you chose and go on. After the choice, do not reopen it without a reason.
+
+### Making the three sketches
 
 Asked for a design, a model returns nearly the same one each time, and rewording the request does not change that. So make the difference on purpose.
 
-Build the main screen three times, roughly, with the same real content, one for each idea that survived. Between any two, at least four of these must differ, and the last three always do:
+Build the main screen three times, roughly, with the same real content: one for each idea, or the chosen idea in three atmospheres. In the second case the composition may stay. Between any two, at least four of these must differ, and the last three always do:
 
 - **Composition:** one thing fills the screen, a list with a detail, a map or timeline, a flowing page.
 - **What is biggest:** a picture, a number, a sentence, the whole set at once.
@@ -44,7 +59,9 @@ Build the main screen three times, roughly, with the same real content, one for 
 - **Ground and light:** tinted, coloured, dark, lit by the content, soft gradient, white for a reason.
 - **Colour and shape:** soft or saturated, few or many, round or strict, flat or with depth.
 
-Another accent colour is not another direction. Put the three screenshots next to each other and choose by: is the answer visible in a second, is the content the hero, would someone remember it, does it look current? Take the best part of the losers. If the user is there, show them the three and ask which place on which one they like.
+Another accent colour is not another direction. Put the three screenshots next to each other and choose by: is the answer visible in a second, is the content the hero, would someone remember it, does it look current? Take the best part of the losers. Unless they left the choice to you, show the three to the user and ask which place on which one they like.
+
+If a design canvas is connected, draw the three there, side by side. Otherwise three simple pages do the same job.
 
 Rough means one screen, no settings, no extra states. It does not mean bare: a draft without its own ground, typeface and shapes cannot be compared.
 
@@ -68,13 +85,13 @@ Everything uses the sheet. A value outside it is either a mistake or a new decis
 
 **Typeface.** Compare two or three on real words, at the real size, in every language of the product, and say why one won. Titles are clearly larger than text, tighter, with line height near 1.1. Text is 15 to 17 px or more, side notes at least 13, line height near 1.45, no thin weights. Figures in columns have equal width. Check the gaps between large letters and digits by eye. The system font gives every product the same voice. It suits a quiet tool; where type carries the character, propose one named free typeface and ask for the download. The program carries the file and its licence. Without a download, look through all installed families, not only the default one.
 
-**Background.** Chosen, not left over. It carries more of the atmosphere than any other part, because it is the largest. It can be plain, tinted, coloured, or take light from the user's own content. Pure white is a choice like any other and needs its reason. So is a pale cool tint with a blue button, the next place models go when white is taken. Text on it passes the contrast check at its brightest and its darkest place.
+**Background.** Chosen, not left over. It carries more of the atmosphere than any other part, because it is the largest. It can be plain, tinted, coloured, or take light from the user's own content. Pure white is a choice like any other and needs its reason. So is a pale cool tint with a blue button, the next place models go when white is taken. [colour.md](colour.md) has grounds that are neither. Text on it passes the contrast check at its brightest and its darkest place.
 
 **Panels.** A panel says "this is separate". If a gap and a heading say it, drop the panel. Pictures, text and lists can lie on the ground. An inner corner equals the outer radius minus the padding.
 
 **Buttons and fields.** One strong button on a screen (where the main action is a slider, a search or the content itself, that is the strong thing and no button is needed), the rest quiet but still recognisable. Quiet can be a soft fill, a tint of the ground, a shape or a clear underline. An outline around every one of them turns the screen into a wireframe. The strong button takes its colour from the product's palette; near-black is what remains when nobody picked one. Equal rank means equal height and shape. Design hover, pressed, focus and disabled. The label answers the question the text asks. An action or a question sits where its item is, not in a box at the top.
 
-**Large areas of colour.** The larger the area, the softer the colour. Full strength is for small things and for one large field at most. Several colours side by side share a similar lightness and strength, so that none shouts. Text on them is tinted towards them, not plain white or black everywhere. Colour that belongs to the content and colour for the action must not be confused: give the action a shape and a place of its own.
+**Large areas of colour.** The larger the area, the softer the colour. Soften by lightness and strength, not by mixing in another colour. Full strength is for small things and for one large field at most. Several colours side by side share a similar lightness and strength, so that none shouts. Text on them is tinted towards them, not plain white or black everywhere. Colour that belongs to the content and colour for the action must not be confused: give the action a shape and a place of its own.
 
 **Icons.** One family, one line weight. Use one where it is faster to recognise than a word, otherwise use the word.
 

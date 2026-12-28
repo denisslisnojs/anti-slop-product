@@ -102,6 +102,14 @@ Fresh builders with only the rules and a brief: a subscription tracker, a decisi
 - **What changed.** The atmosphere came in, along with drafts that differ in ground, typeface and shape, a reason beside every decision, softer colour on large areas, and the comparison of the final with its draft.
 - **Round two,** new builders, main screens only. Three different palettes, two of three left the system font, and the content became the picture: charges standing on their days, sliders painted with who would win, dishes drawn from their ingredients. What still repeats: a pale ground and a blue or indigo action colour. The sentence about that in design.md was added afterwards and has not been tried.
 
+## Colour and tools in version 3.2
+
+- **The combinations.** 348 combinations by Sanzo Wada, from the open data set named in colour.md. The figures there were counted by a script from the converted colours: loud means a chroma above 0.15 in OKLCH, strong and quiet together a difference of 0.04 or more. The conversion from print is approximate, so read them as proportions.
+- **Direct conversion misleads.** The first data set we opened turned Cobalt Green into `#94ff94`; through a print profile it is `#96d1aa`. The palettes here use the second.
+- **What the sample screen taught.** One screen with invented sums, the same layout in 31 palettes. Blending colours with a dark ground gave brown and grey mud, which led to rule 4 of colour.md. Darkened yellow and orange went brown, which led to rule 5. In 11 of the 31, a middle tone could hold neither dark nor light text, which led to rule 6. One dull palette was dropped.
+- **The user chooses the direction.** Added at the request of the user of this skill, who wanted to hear the ideas before the work starts. It fits the study with designers above, where concrete input helped, but it has not been tried.
+- **Not shown.** Judged by the author of the rules on one layout. No fresh builder has worked with this version yet, and nobody has compared it with version 3.1. The advice on connected tools is reasoning, not a result.
+
 ## Practitioners
 
 - [Adrian Krebs, 1,590 Show HN pages](https://www.adriankrebs.ch/blog/design-slop): 22% showed four or more template patterns. The [detector](https://github.com/AdrianKrebs/design-slop-cop) is open source.

@@ -18,6 +18,7 @@ What the user asks for outranks every rule here, and so does an existing design 
 | Working on | Read |
 |---|---|
 | The look of anything new, or a redesign | [references/design.md](references/design.md) |
+| Choosing colours, or a palette that looks like every other | [references/colour.md](references/colour.md) |
 | Screens, forms, controls, states, accessibility, speed | [references/interface.md](references/interface.md) |
 | Any text a user reads | [references/copy.md](references/copy.md) |
 | Code, tests, editing an existing project, reporting | [references/code.md](references/code.md) |
@@ -26,12 +27,22 @@ What the user asks for outranks every rule here, and so does an existing design 
 
 In a long session, come back to this file before each new screen.
 
+## Use the tools that are there
+
+Before designing, look at what this session offers beyond code: connectors, plugins, other skills, programs on the computer. Use what makes this design better or quicker, and say in one line which and why.
+
+- **A design canvas** (Make It Pretty, Figma, Canva and the like) suits the three drafts: the user sees them early and can move things by hand.
+- **Pictures, icons, 3D, type:** real material beats shapes drawn in code. Check the licence.
+- **A browser** for screenshots and for looking at current products.
+
+A tool does not replace the decisions. Its templates and styles are defaults like any other, and what comes out goes through section 4. Read the user's existing files in it, but change only what the task is about. Ask before installing something, spending money or credits, publishing, or sending private data to an outside service. If nothing is connected, the work goes on without it.
+
 ## 1. Have an idea before you have a layout
 
 1. **Name the use and the material.** Who opens this, where, how often? What is it made of: photos, sums, notes, routes? What states can one item be in, and what changes over time?
 2. **Take the idea from that material and how it behaves:** its states, its changes, what connects or runs out. If the idea could be removed and nothing would be lost, it is decoration.
 3. **Borrow how a thing works, never how it looked.** No drawers, handles, ruled paper, lamps, cords, enamel, wood or screws. A drawn old object makes software look twenty years old, however well it is drawn. Exceptions: games, illustrated scenes that are themselves the product, and a user who asks for retro.
-4. **Write four ideas, drop the first.** It is usually what every model gives for this brief. Drop any that needs an antique to be understood. The three left become the drafts in rule 8.
+4. **Write four ideas, drop the first.** It is usually what every model gives for this brief. Drop any that needs an antique to be understood. **Tell the user the three left before you build,** in plain words, with the one you would take and why. Offer to sketch them. The user chooses, mixes or asks for others. How to present them is in design.md, part 3.
 5. **Do not repeat your last project,** and do not escape one template into the next. Cream with terracotta and a serif, near-black with one bright accent, tiny uppercase monospace labels, 01/02/03 markers, grey-green retro equipment with industrial lettering, and pure white with a near-black button, outlined buttons and flat saturated blocks are later generations of defaults.
 6. **Swap test.** Put another product's name on the design. If it still fits, it belongs to nobody.
 
@@ -40,7 +51,7 @@ In a long session, come back to this file before each new screen.
 A model gives nearly the same design for every brief. Bans alone do not change that, they bring the next default. Comparing does.
 
 7. **Look at current products people admire in this field** before drawing. If you cannot open them, name three from memory and say so. Note what they share, since users expect it, and what none of them does. Do not copy one.
-8. **Make three rough versions of the main screen** with the same real content. Each has its own composition and its own atmosphere: ground, light, typeface, shapes, softness of colour. Compare the screenshots, choose one, take the best of the others. Two are enough for something small.
+8. **Make three rough versions of the main screen** with the same real content: the three ideas if the user wants to see them or leaves the choice to you, or the chosen idea in three atmospheres if they already picked one in words. Each idea has its own composition, and each version its own atmosphere: ground, light, typeface, shapes, softness of colour. The three grounds come from three different palettes, see colour.md. Compare the screenshots, choose one, take the best of the others. Two are enough for something small.
 9. **Write the decisions down once,** as variables: type sizes, spacing, radii, greys, colours with their jobs, shadows, motion. Each has a reason that comes from this product. Typeface, background, panels, buttons and animation follow them, so the screen reads as one piece.
 10. **The content is the most visible thing,** and one memorable part of it is made really well. Panels, lines and buttons step back. No grid of identical cards, no pill badge above the heading, no row of stat tiles, no fade-in because it is customary.
 

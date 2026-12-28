@@ -2,6 +2,8 @@
 
 A Claude Code skill for software that should not look or feel like AI slop. Its weight is on design and usability, because that is what people notice first: take the idea from the product's own content, compare three rough directions, write the decisions down once, make it comfortable, then look at real screenshots and fix what is weak. A short floor covers readable code, security and honest reporting.
 
+Version 3.2 adds thirty colour combinations by the Japanese artist Sanzo Wada, checked for screens, tells Claude to use the design tools you have connected, and has it offer you three ideas to choose from before it builds.
+
 It has 26 rules and separate notes that Claude reads when the work calls for them. They share one idea: slop starts where nobody made a decision.
 
 ## What the comparison showed
@@ -50,5 +52,7 @@ What you ask for always outranks the rules. If you want purple, you get purple.
 ## Credits
 
 The rules and the research were written with Claude. They build on the studies and articles listed in [evidence.md](skills/anti-slop-product/references/evidence.md), including the skills [unslop-ui](https://github.com/iamneilroberts/claude-skills/blob/main/skills/unslop-ui/SKILL.md) and [avoid-ai-design](https://github.com/funboy322/avoid-ai-design).
+
+The colours come from Sanzo Wada through the open data sets of [Dain M. Blodorn Kim](https://github.com/dblodorn/sanzo-wada) and [Matt DesLauriers](https://github.com/mattdesl/dictionary-of-colour-combinations), see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 [MIT License](LICENSE)
